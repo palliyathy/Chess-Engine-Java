@@ -1,0 +1,47 @@
+<link rel="stylesheet" href="style.css">
+
+<div id="app">
+    <div id="leftColumn">
+        <div id="statusBar"></div>
+        <div id="board"></div>
+    </div>
+
+    <div id="sidebar">
+        <div id="settings">
+
+            <button id="newGameButton" class="sideBarButton">New Game</button>
+            <button id="flipBoardButton" class="sideBarButton">Flip Board</button>
+
+            <label class="toggleSwitch">
+                <input type="checkbox" id="onePlayerToggle">
+                <span class="slider"></span>
+                <span id="modeLabel">vs Computer</span>
+            </label>
+
+            <div id="modeOptions">
+                <div id="colorChoice" class="hidden">
+                    <label>
+                        <input type="radio" name="humanColor" value="white"> Play White
+                    </label>
+                    <label>
+                        <input type="radio" name="humanColor" value="black"> Play Black
+                    </label>
+                </div>
+
+                <label id="autoFlipContainer" class="toggleSwitch">
+                    <input type="checkbox" id="autoFlip">
+                    <span class="slider"></span>
+                    Auto-Flip
+                </label>
+            </div>
+
+        </div>
+        <div id="moveList">
+            <table id="moveTable"></table>
+        </div>
+    </div>
+</div>
+
+<div id="promotionOverlay" class="hidden"></div>
+
+<script src="script.js"></script>
